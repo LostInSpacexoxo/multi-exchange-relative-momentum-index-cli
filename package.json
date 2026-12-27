@@ -26,7 +26,8 @@
     "lint": "biome lint src test scripts",
     "test": "npm run build && node --test test/*.test.mjs",
     "test:live": "npm run build && node scripts/live.mjs",
-    "verify:package": "npm run build && node scripts/verify-package.mjs"
+    "verify:package": "npm run build && node scripts/verify-package.mjs",
+    "prepack": "npm run build"
   },
   "dependencies": {
     "@siebly/htx-api": "1.2.1",
